@@ -99,7 +99,7 @@ Where does your source code live?
 Link to your Ideas List (this is the most important part of the application!)
 -----------------------------------------------------------------------------
 
-<https://wiki.lernstick.ch/doku.php?id=gsoc-ideas>
+https://github.com/imedias/lernstickAdvanced/wiki/Idea-List-for-GSoC
 
 You'll also be asked to complete a profile for your organization
 including the following:
