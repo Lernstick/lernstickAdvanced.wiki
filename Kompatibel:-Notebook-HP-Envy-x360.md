@@ -6,7 +6,7 @@
 | Lernstick-Version    | 23.01.2019                                                 |
 | Getestet             | 28.01.2019                                                 |
 | Zuletzt aktualisiert |                                                            |
-| Fazit                | Status (funktioniert seit 4.19 Kernel Update \*mit\* WLAN) |
+| Fazit                | Status (funktioniert seit 4.19 Kernel Update **mit** WLAN) |
 
 ### Checkliste
 
