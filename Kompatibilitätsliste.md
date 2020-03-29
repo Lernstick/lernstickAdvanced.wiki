@@ -1,7 +1,8 @@
 # 
 Die von uns getesteten Geräte befinden sich hier: https://www.digitale-nachhaltigkeit.unibe.ch/dienstleistungen/lernstick/hardware/index_ger.html
 # Notebooks
-Von der Community getestete Geräte. Um ein neues Gerät in die Liste aufzunehmen bitte folgendes Formular ausfüllen: [Lernstick Notebook](https://docs.google.com/forms/d/e/1FAIpQLSePe8Yzag5nkeuHOc4oeLQ15rSqKKWO1gE8mvkUlp5KYQefzQ/viewform)
+Von der Community getestete Geräte.   
+Um ein neues Gerät in die Liste aufzunehmen bitte folgendes Formular ausfüllen: [Lernstick Notebook](https://docs.google.com/forms/d/e/1FAIpQLSePe8Yzag5nkeuHOc4oeLQ15rSqKKWO1gE8mvkUlp5KYQefzQ/viewform)
 | Name                                                                                                                                          | Funktioniert | Anmerkungen                                  |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|--------------|----------------------------------------------|
 | [Apple MacBookPro 15" mit Touchbar](https://github.com/imedias/lernstickAdvanced/wiki/Kompatibel:-Notebook-Apple-MacBookPro-15%22)            | Ja           |                                              |
