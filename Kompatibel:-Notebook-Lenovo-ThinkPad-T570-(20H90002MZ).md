@@ -8,7 +8,8 @@
 | Fazit                | funktioniert alles, ausser Bluetooth                                                                                                                                                                                                                                                            |
 
 ### Checkliste
-
+| Test                                                             |    |
+| ---------------------------------------------------------------- | -- |
 | Booten ab DVD                                                    |    |
 | Booten ab USB                                                    | x  |
 | Booten ab SD-Karte                                               |    |
