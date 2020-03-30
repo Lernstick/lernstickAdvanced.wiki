@@ -35,7 +35,7 @@ Primarschulen](http://stadt.winterthur.ch/info/news/news-detail/article/kredit-f
 Programmen gibt von uns aus einige Unterrichtsmaterialien. Diese finden
 man unter
 [Unterrichtsideen](https://www.digitale-nachhaltigkeit.unibe.ch/dienstleistungen/lernstick/unterrichtsideen/index_ger.html).
-* Erklärvideo zum Starten des Lernsticks: https://www.youtube.com/watch?v=g4Ur0br2u8s&t=5s
+* Erklärvideo zum Starten des Lernsticks: https://www.youtube.com/watch?v=g4Ur0br2u8s
 # Videos
 
 * [Der Lernstick in der Stadt Winterthur von
