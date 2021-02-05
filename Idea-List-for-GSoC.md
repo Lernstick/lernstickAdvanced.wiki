@@ -15,6 +15,37 @@ and general Tasks for Lernstick.
 
 # Lernstick
 
+## Automatic snapshot creation with Btrfs
+For the user data partition called "persistence" we currently use ext4.
+ext4 is pretty stable but newer filesystems like Btrfs provide snapshots
+which can be used with a relative small overhead.
+
+### Subtaks
+  - Design a subvolume layout that works for our use case
+  - Create a utility for creating the snapshots
+  - Integrate support into DebianLive Copy
+  - Add support for backups via btrfs-send
+  - Add a user friendly way to browse snapshots (Integration into Nautilus?)
+
+### Current status
+Using Btrfs as persistence partition is supported.
+Basic discussion for an implementation can be found here: https://github.com/imedias/lernstickAdvanced/issues/22
+
+
+### required skills / knowledge
+
+Debian, basic knowledge of file systems, 
+
+### Difficulty
+
+Medium
+
+### Possible mentors
+
+Dr. Ronny Standtke: ronny.standtke@inf.unibe.ch
+
+
+
 ## Full disk encryption
 
 Lernstick is installed on removable Media like a USB thumb drive and
@@ -22,13 +53,13 @@ depending on the use case students store their personal information on
 them. This data is stored on a partition called "persistence" and is
 currently not encrypted. Which is an issue because a thumb drive is
 easily lost or stolen. To prevent that their data is exposed to any one
-that gets that drive this idea proposes to implement encryption for the
-data partition. The challenge is to build a system that is robust enough
+that gets that drive the "persistence" needs to encrypted and for the
+user there must be an easy way to utilize that encryption.
+The challenge is to build a system that is robust enough
 to enable encryption by default without making Lernstick a lot tougher
-to use for administrators and users.
+to use for administrators and users. 
 
 ### Substask
-
   - Designing the encryption architecture
       - Decryption for Updates 
           - School update master key
@@ -47,13 +78,9 @@ to use for administrators and users.
     read
 
 ### Current status
-
-Debian live supports [Luks encrypted
-partitions](https://live-team.pages.debian.net/live-manual/html/live-manual/customizing-run-time-behaviours.en.html#581).
-It currently probes all encrypted partitions which is not optimal, so
-changes to live-boot might be required. There is a basic PoC support for
-encryption in a branch for [DebianLive
-Copy](https://github.com/imedias/DebianLiveCopy/tree/encryption).
+Basic support is integrated into Debian Live and DebianLive Copy.
+This already enables some users to encrypt their partition, 
+but is not user friendly such that it can be enabled by default.
 
 ### required skills / knowledge
 
@@ -76,71 +103,6 @@ Dr. Ronny Standtke: ronny.standtke@inf.unibe.ch
   - Live Config: <https://github.com/imedias/lernstick-config>
   - Debian Live Manual:
     <https://live-team.pages.debian.net/live-manual/html/live-manual/index.en.html>
-
-## Remote Monitoring
-
-This project is to integrate/develop a teacher friendly version, to see
-what is on the monitors of a class and do other interactions(e.g.
-locking Screen, Distributing files). There are other Open Source
-projects out there (Veyon, Epoptes) that already do that, but lack some
-features to make them usable for BYOD. There are two ways to add a
-computer that should be supported. The first is a way that the student
-can register with an ID their computer to a the teachers computer, the
-other way is integration with the Exam Environment.
-
-For the first problem can be solved by integrating a auto discovery
-feature to one of the current solutions and integrating that into
-Lernstick.
-
-For the second problem there is a different problem to solve, that can
-benefit also the first part. In an exam we don't have unlimited
-bandwidth or completely stable Inter/Intranet connection. For that a
-solution has to be developed where reconnects are handled fine and the
-bandwidth is as low as possible.
-
-### Subtasks
-
-  - Evaluating existing Open Source solutions
-      - If current solutions doesn't work implementing a version that
-        supports:
-          - Viewing Screens
-          - Locking Screens
-          - Distributing files
-  - Implementing discovery functionality
-      - Multicast vs. Broadcast
-      - Tunneling?
-  - Developing an Client for Lernstick and the application
-  - Benchmarking
-  - Integration with Lernstick
-
-### Stretch goals
-
-  - Integration with the Exam environment
-
-### Current status
-
-In 2018 there was a [student
-project](https://web.fhnw.ch/technik/projekte/i/ip518/schaerer-roelli/index.html)
-trying to integrate Veyon by writing a separate application to do the
-auto discovery and integration into Veyon. This project was never fully
-finished and integrated, because some parts were missing/not fully
-working.
-
-For Epoptes you can point the local client to a IP-Address, but this is not an
-optimal solution.
-
-### Required skills / knowledge
-
-Linux, network (UDP/TCP, Boadcasting, Multicast), Java, can read code
-from different languages
-
-### Difficulty
-
-Medium to Advanced
-
-### Possible Mentors
-
-Dr. Ronny Standtke: ronny.standtke@inf.unibe.ch
 
 # Exam Environment
 The exam environment is of the core
@@ -256,5 +218,7 @@ into:
       - Instead of using a customized Debian-Live migrate to dracut
   - Delta Updates for packages
       - Snapshots
+  - Improving build tooling (currently some bash scripts)
+  - Add the support for automated testing with for example [openQA](http://open.qa/)
   - Reviewing and implementing Remote Desktop Support
       - <https://github.com/Lernstick2-Team/rscc>
