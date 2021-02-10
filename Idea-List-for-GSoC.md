@@ -208,6 +208,22 @@ Advanced
 Roman Gruber: roman.gruber@inf.unibe.ch Dr. Ronny Standtke:
 ronny.standtke@inf.unibe.ch
 
+## Elasticsearch integration in Glados
+
+A powerful search functionality is essential for an application containing a large amount of data. It should be possible to search through files created by the student during an exam as soon as the data resides on the server. The data produced by the student can be arbitrary; for example office documents, PDFs, or mere text files. An example scenario where the search functionality is crucial can be if the student accidentally deleted an important file. The teacher can search for that file by its contents and restore it, instead of browsing through the backups.
+
+### Required skills
+
+Elasticsearch, Indexing, PHP
+
+### Difficulty
+
+Medium
+
+### Potential mentors
+
+Roman Gruber: roman.gruber@inf.unibe.ch
+
 # Other Ideas
 
 If you have other ideas to improve Lernstick with your project, feel
