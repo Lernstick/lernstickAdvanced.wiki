@@ -5,6 +5,7 @@ Von der Community getestete Geräte.
 Um ein neues Gerät in die Liste aufzunehmen bitte folgendes Formular ausfüllen: [Lernstick Notebook](https://docs.google.com/forms/d/e/1FAIpQLSePe8Yzag5nkeuHOc4oeLQ15rSqKKWO1gE8mvkUlp5KYQefzQ/viewform)
 | Name                                                                                                                                          | Funktioniert | Anmerkungen                                  |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|--------------|----------------------------------------------|
+| Apple MacBook Air / Pro 13" (2021)                                                                                                            | Nein         | Der M1-Chip wird unter Linux derzeit nicht unterstüzt|
 | [Apple MacBookPro 15" mit Touchbar](https://github.com/imedias/lernstickAdvanced/wiki/Kompatibel:-Notebook-Apple-MacBookPro-15%22)            | Ja           |                                              |
 | [Apple MacBookPro 13" ohne Touchbar](https://github.com/imedias/lernstickAdvanced/wiki/Kompatibel:-MacBook-Pro-13%22-ohne-Touchbar)           | Ja           |                                              |
 | [Acer Aspire One (A01-131)](https://github.com/imedias/lernstickAdvanced/wiki/Kompatibel:-Netbook---Acer-Aspire-One-(A01-131))                | Ja           | UEFI Einstellung vorgenommen                 |
