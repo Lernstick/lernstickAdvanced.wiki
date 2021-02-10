@@ -216,7 +216,7 @@ There is already quite some integration work done (https://github.com/imedias/gl
 
 ### Required skills
 
-Elasticsearch, Indexing, PHP
+Elasticsearch, Indexing
 
 ### Difficulty
 
