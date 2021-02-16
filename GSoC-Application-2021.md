@@ -164,6 +164,6 @@ Organization specific application information
 ---------------------------------------------
 
 Please send us your CV and your experiences with Linux, Bootloaders,
-Encryption, Debian, Debian Live, Shell Scripts, Java, JavaFX, Swing or
+Encryption, Btrfs, Debian, Debian Live, Shell Scripts, Java, JavaFX, Swing or
 other computer science topics to the following email address:
 ronny.standtke\@inf.unibe.ch
