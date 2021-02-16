@@ -158,7 +158,7 @@ Mailing-List: <https://groups.google.com/forum/#!forum/lernstick>
 #Tags for technology and topics
 --------------------------------
 
-Linux, Debian, bootloaders, debian live, java, javafx, swing
+Linux, Debian, bootloaders, debian live, java, javafx, swing, btrfs
 
 Organization specific application information
 ---------------------------------------------
