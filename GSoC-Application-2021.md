@@ -136,7 +136,7 @@ Public Procurement
 Logo
 ----
 
-TODO add Logo
+![Lernstick logo](https://www.digitale-nachhaltigkeit.unibe.ch/unibe/portal/fak_naturwis/a_dept_math/c_iinfamath/abt_digital/content/e90973/e713802/e1022521/Lernstick_Logo-EDU_rgb_ger.png)
 
 Primary open source license
 ---------------------------
