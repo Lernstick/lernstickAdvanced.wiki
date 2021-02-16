@@ -146,7 +146,7 @@ GPL
 Organization website
 --------------------
 
--   lernstick.ch (German)
+-   <https://lernstick.ch> (German)
 -   <https://www.digitale-nachhaltigkeit.unibe.ch/services_and_support/lernstick/index_eng.html>
     (English)
 
