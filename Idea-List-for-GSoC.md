@@ -4,7 +4,7 @@ project for GSoC. For more general information visit:
 <https://www.digitale-nachhaltigkeit.unibe.ch/services_and_support/lernstick/index_eng.html>
 
 Before choosing a idea for a project proposal, research into the given
-ideas and technologies is required. Lernstick is based an a lot of
+ideas and technologies is required. Lernstick is based on a lot of
 different technologies and for some tasks you have to have an
 understanding about most of them. If you are interested in an idea and
 have questions please contact the given Mentor or ask on the [mailing
