@@ -34,7 +34,7 @@ Basic discussion for an implementation can be found here: https://github.com/ime
 
 ### required skills / knowledge
 
-Debian, basic knowledge of file systems, 
+Debian, basic knowledge of file systems, Java (for integration with DebianLive Copy)
 
 ### Difficulty
 
