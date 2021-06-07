@@ -14,7 +14,7 @@
 | Booten ab USB                                                    | Ja - Alt-Taste gedrückt halten                                     |
 | Booten ab SD-Karte                                               | nicht getestet                                                     |
 | Touchpad (bewegen, klicken, drag\&drop, scrollen)                | Ja                                                                 |
-| Touchscreen                                                      | nicht vorhanden an macBook Pro                                     |
+| Touchscreen                                                      | nicht vorhanden an MacBook Pro                                     |
 | Netzwerkverbindung via Ethernet                                  | Ja - mit Thunderbolt/USB-C Adapter                                 |
 | Netzwerkverbindung via WLAN                                      | Nein                                                               |
 | Tonausgabe über Lautsprecher                                     | Nein - Alternativ: Bluetooth Lautsprecher geht!                    |
