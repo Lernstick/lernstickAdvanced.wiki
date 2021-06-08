@@ -1,3 +1,44 @@
+## Test mit Lernstick-Version 2021-03-20 (Debian 10)
+
+| Gerätemodel          | MacBookPro 15" (2016)                   |
+| -------------------- | --------------------------------------- |
+| Eckdaten             | inkl. Touchbar                          |
+| Markteinführung      | 2016                                    |
+| Lernstick-Version    | 2021-03-20 (Debian 10)                  |
+| Getestet             | 8.06.2021                               |
+| Zuletzt aktualisiert | 8.06.2021                               |
+| Fazit                | Status (in progress)                    |
+
+### Checkliste (in Arbeit)
+
+| Booten ab DVD                                                    | nicht getestet, wahrsch. nicht mögl., wegen USB-C only Anschlüssen |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Booten ab USB                                                    | Ja - Alt-Taste gedrückt halten                                     |
+| Booten ab SD-Karte                                               | nicht getestet                                                     |
+| Touchpad (bewegen, klicken, drag\&drop, scrollen)                | Ja                                                                 |
+| TouchBar                                                         | Ja (mit GNOME und Cinnamon getestet)                                     |
+| Touchscreen                                                      | nicht vorhanden an MacBook Pro                                     |
+| Netzwerkverbindung via Ethernet                                  | Ja - mit Thunderbolt/USB-C Adapter                                 |
+| Netzwerkverbindung via WLAN                                      | Nein                                                               |
+| Tonausgabe über Lautsprecher                                     | Nein - Alternativ: Bluetooth Lautsprecher geht!                    |
+| Tonausgabe schaltet stumm, wenn Kopfhörer angesteckt werden      |                                                                    |
+| Tonaufnahme via eingebautem Mikrofon (z. B. mit Audacity testen) | Nein                                                               |
+| Tonaufnahme via Headset                                          | nicht getestet                                                     |
+| Webcam (z. B. mit Cheese testen)                                 | Ja                                                               |
+| Projektor (als Zweitbildschirm und auch gespiegelt)              | nicht getestet                                                     |
+| 3D-Grafik (z. B. mit Extreme TuxRacer testen)                    | nicht getestet                                                     |
+| Bluetooth-Adapter (z. B. Verbindung zum Smartphone testen)       | Ja, nur mit Bluetooth Lautsprecher getestet                        |
+| Suspendieren                                                     | Ja, aber Verbindung zum USB Stick getrennt                         |
+| Aufwachen nach Suspendieren (WLAN nochmals testen\!)             | Ja, aber Neustart zwingend erforderlich, weil USB getrennt         |
+| Multimedia-Tasten (lauter, leiser, stumm)                        | Nein, hat aber vorher schonmal funktioniert (Version Debian 10)    |
+| Anzeige Ladestand der Batterie                                   | Ja                                                                 |
+
+## Test mit Lernstick-Version 2021-05-19 (Debian 11)
+
+Achtung: TouchBar funktioniert nicht, anscheinend liegt das an Debian 11, 
+welches zum aktuellen Zeitpunkt noch eine Vorabversion ist! 
+(Datum: 2021-06-07)
+
 | Gerätemodel          | MacBookPro 15" (2016)                   |
 | -------------------- | --------------------------------------- |
 | Eckdaten             | inkl. Touchbar                          |
@@ -5,7 +46,7 @@
 | Lernstick-Version    | 2021-05-19 (Debian 11)                  |
 | Getestet             | 7.06.2021                               |
 | Zuletzt aktualisiert | 7.06.2021                               |
-| Fazit                | Status (fertig)                    |
+| Fazit                | Status (fertig)                         |
 
 ### Checkliste
 
@@ -29,7 +70,7 @@
 | Suspendieren                                                     | Ja, aber Verbindung zum USB Stick getrennt                         |
 | Aufwachen nach Suspendieren (WLAN nochmals testen\!)             | Ja, aber Neustart zwingend erforderlich, weil USB getrennt         |
 | Multimedia-Tasten (lauter, leiser, stumm)                        | Nein, hat aber vorher schonmal funktioniert (Version Debian 10)    |
-| Anzeige Ladestand der Batterie                                   | Ja                              |
+| Anzeige Ladestand der Batterie                                   | Ja                                                                 |
 
 ### Kommentare
 
