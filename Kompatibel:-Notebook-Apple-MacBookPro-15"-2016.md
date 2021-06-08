@@ -1,4 +1,4 @@
-## Test mit Lernstick-Version 2021-03-20 (Debian 10)
+# Test mit Lernstick-Version 2021-03-20 (Debian 10)
 
 | Gerätemodel          | MacBookPro 15" (2016)                   |
 | -------------------- | --------------------------------------- |
@@ -33,7 +33,7 @@
 | Multimedia-Tasten (lauter, leiser, stumm)                        | Nein, hat aber vorher schonmal funktioniert (Version Debian 10)    |
 | Anzeige Ladestand der Batterie                                   | Ja                                                                 |
 
-## Test mit Lernstick-Version 2021-05-19 (Debian 11)
+# Test mit Lernstick-Version 2021-05-19 (Debian 11)
 
 Achtung: TouchBar funktioniert nicht, anscheinend liegt das an Debian 11, 
 welches zum aktuellen Zeitpunkt noch eine Vorabversion ist! 
