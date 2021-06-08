@@ -4,8 +4,8 @@
 | Markteinführung      | 2016                                    |
 | Lernstick-Version    | 2021-05-19 (Debian 11)                  |
 | Getestet             | 7.06.2021                               |
-| Zuletzt aktualisiert | 7.06.2021.                              |
-| Fazit                | Status (in Progress)                    |
+| Zuletzt aktualisiert | 7.06.2021                               |
+| Fazit                | Status (fertig)                    |
 
 ### Checkliste
 
@@ -14,6 +14,7 @@
 | Booten ab USB                                                    | Ja - Alt-Taste gedrückt halten                                     |
 | Booten ab SD-Karte                                               | nicht getestet                                                     |
 | Touchpad (bewegen, klicken, drag\&drop, scrollen)                | Ja                                                                 |
+| TouchBar                                                         | Nein (mit GNOME und Cinnamon getestet)                                                               |
 | Touchscreen                                                      | nicht vorhanden an MacBook Pro                                     |
 | Netzwerkverbindung via Ethernet                                  | Ja - mit Thunderbolt/USB-C Adapter                                 |
 | Netzwerkverbindung via WLAN                                      | Nein                                                               |
