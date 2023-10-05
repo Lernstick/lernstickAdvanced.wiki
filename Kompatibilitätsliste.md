@@ -1,8 +1,10 @@
 # 
-Die von uns getesteten Geräte befinden sich hier: https://www.digitale-nachhaltigkeit.unibe.ch/dienstleistungen/lernstick/hardware/index_ger.html
+Weitere vom Lernstick-Team getestete Geräte (USB-Sticks, WLAN-Adapter, USB-Hubs, ...) befinden sich unter https://www.bfh.ch/de/forschung/forschungsbereiche/lernstick/hardware-software/
 # Notebooks
-Von der Community getestete Geräte.   
-Um ein neues Gerät in die Liste aufzunehmen bitte folgendes Formular ausfüllen: [Lernstick Notebook](https://docs.google.com/forms/d/e/1FAIpQLSePe8Yzag5nkeuHOc4oeLQ15rSqKKWO1gE8mvkUlp5KYQefzQ/viewform)
+Um ein neues Gerät in die Liste aufzunehmen bitte folgendes Formular ausfüllen: [Lernstick-Kompatibilität mit Notebook](https://docs.google.com/forms/d/e/1FAIpQLSePe8Yzag5nkeuHOc4oeLQ15rSqKKWO1gE8mvkUlp5KYQefzQ/viewform) 📝
+
+Dies sind durch die Community getestete Geräte:
+
 | Name                                                                                                                                          | Funktioniert | Anmerkungen                                  |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|--------------|----------------------------------------------|
 | Apple MacBook Air / Pro 13" (2021)                                                                                                            | Nein         | Der M1-Chip wird unter Linux derzeit nicht unterstüzt|
